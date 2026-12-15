@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?logo=google&logoColor=white)](https://script.google.com)
-[![Made with ❤️](https://img.shields.io/badge/Made%20with-❤️-red.svg)](https://github.com/YOUR_USERNAME/banking-expense-tracker)
+[![Made with ❤️](https://img.shields.io/badge/Made%20with-❤️-red.svg)](https://github.com/HiteshPranav267/hdfc-finance-tracker)
 
 ## 📋 Overview
 
@@ -127,12 +127,6 @@ This project is for personal financial tracking only. Always verify transactions
 - Built with Google Apps Script
 - Inspired by the need for automated personal finance tracking
 - Thanks to the open-source community
-
-## 📧 Contact
-
-Your Name - [@yourtwitter](https://twitter.com/yourtwitter)
-
-Project Link: [https://github.com/YOUR_USERNAME/banking-expense-tracker](https://github.com/YOUR_USERNAME/banking-expense-tracker)
 
 ## ⭐ Star History
 
